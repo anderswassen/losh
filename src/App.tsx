@@ -53,7 +53,6 @@ function Game({ leftName, rightName, onBackToStart }: { leftName: string; rightN
       {state.phase !== 'finale' && (
         <HUD
           lovePercent={state.lovePercent}
-          totalHits={state.totalHits}
           maxHits={state.maxHits}
         />
       )}

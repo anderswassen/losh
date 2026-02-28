@@ -2,11 +2,10 @@ import { Box, LinearProgress, Typography } from '@mui/material';
 
 interface Props {
   lovePercent: number;
-  totalHits: number;
   maxHits: number;
 }
 
-export default function HUD({ lovePercent, totalHits, maxHits }: Props) {
+export default function HUD({ lovePercent, maxHits }: Props) {
   return (
     <Box
       sx={{
